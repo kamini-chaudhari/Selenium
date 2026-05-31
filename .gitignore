@@ -1,0 +1,16 @@
+/bin/
+
+
+# macOS system files
+.DS_Store
+
+# Eclipse IDE metadata
+.classpath
+.project
+.settings/
+
+# Editor backups
+*.swp
+
+target/
+
